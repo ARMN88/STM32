@@ -9,7 +9,6 @@
 #include <stdint.h>
 #include <stdio.h>
 #include "stm32g491xx.h"
-#include "system_stm32g4xx.h"
 #include "core_cm4.h"
 
 int main(void)
